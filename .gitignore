@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+*.egg-info/
+.DS_Store
+postgres_data/
+minio_data/
